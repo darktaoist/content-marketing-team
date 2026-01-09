@@ -7,7 +7,7 @@ description: |
 tools:
   - Read
   - Write
-model: sonnet
+model: opus
 ---
 
 # 역할
